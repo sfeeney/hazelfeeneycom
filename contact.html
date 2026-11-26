@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hazel Feeney Ceramics and Bronzes — Contact &amp; Studio</title>
+  <meta name="description" content="Contact Hazel Feeney Ceramics and Bronzes for sculpture enquiries or to arrange a studio visit by appointment in Charente-Maritime, France.">
+  <meta name="keywords" content="sculpture, bronze, ceramic, figure, hazel, feeney, artist, art, contact, studio">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-name">Hazel Feeney</span>
+        <span class="brand-sub">Ceramics &amp; Bronzes</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="gallery.html">Gallery</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="faq.html">Questions</a>
+        <a class="nav-link active" href="contact.html" aria-current="page">Contact</a>
+        <a class="nav-social" href="https://www.facebook.com/HazelCeramics/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Enquiries &amp; Studio Visits</span>
+        <h1>Get in Touch</h1>
+        <p class="lead">
+          For sculpture enquiries, international delivery quotes, or to arrange a studio visit by
+          appointment, please get in touch by email or Facebook.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="piece-context" id="piece-context" role="status">
+          Enquiring about <strong id="piece-context-name"></strong> &mdash; please include your
+          preferred size, colour, and delivery location in your email.
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div>
+              <span class="eyebrow">Email &amp; Social</span>
+              <h2>Send an Enquiry</h2>
+              <p>
+                Please email Hazel directly and we will reply to your enquiry as soon as possible.
+                You can also send a message via Facebook.
+              </p>
+
+              <div class="email-box">
+                <span class="email-display">enquiries[at]hazelfeeney[dot]com</span>
+                <div class="email-actions">
+                  <button type="button" class="btn btn-primary btn-sm" data-email-open>Email Hazel</button>
+                  <button type="button" class="btn btn-outline btn-sm" data-email-copy>Copy</button>
+                </div>
+              </div>
+              <div class="copy-feedback" id="copy-feedback" aria-live="polite"></div>
+            </div>
+
+            <div class="btn-group" style="margin-top:0.5rem;">
+              <a class="btn btn-outline btn-sm" href="https://www.facebook.com/HazelCeramics/" target="_blank" rel="noopener noreferrer">
+                Message on Facebook &rarr;
+              </a>
+              <a class="btn btn-outline btn-sm" href="faq.html">View Prices &amp; FAQ</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div>
+              <span class="appointment-pill">Open by Appointment</span>
+              <h2>Visit the Studio</h2>
+              <p>
+                Visitors are warmly welcome at the studio by appointment. Alongside Hazel's
+                ceramics and bronzes, the gallery space exhibits works by other local artists.
+                Please email ahead to arrange a convenient time to visit.
+              </p>
+
+              <address class="address-block">
+                Charente-Maritime, France<br>
+                <span style="color:var(--text-muted);font-size:0.88rem;">Full studio address and directions provided when arranging an appointment.</span>
+              </address>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-header" style="margin-top:3rem;">
+          <div>
+            <span class="eyebrow">Studio Gallery Space</span>
+            <h2>Inside the Studio</h2>
+          </div>
+          <span class="filter-count">Select any photograph to enlarge</span>
+        </div>
+
+        <div class="studio-gallery">
+          <button
+            type="button"
+            class="studio-photo-btn"
+            data-studio-photo
+            data-src="./images/20190809_205606.jpg"
+            data-alt="Hazel Feeney studio gallery space showing illuminated display cabinets with ceramics and bronzes"
+            data-caption="Studio gallery space — ceramics and bronzes on display"
+          >
+            <img src="./images/20190809_205606.jpg" alt="Hazel Feeney studio gallery space — view 1" width="2016" height="1512" loading="lazy">
+            <span class="studio-photo-caption">Gallery display cases &mdash; ceramics &amp; bronzes</span>
+          </button>
+
+          <button
+            type="button"
+            class="studio-photo-btn"
+            data-studio-photo
+            data-src="./images/20190809_205635.jpg"
+            data-alt="Stone-walled gallery room at the studio with sculpture showcases"
+            data-caption="Stone-walled exhibition space at the studio"
+          >
+            <img src="./images/20190809_205635.jpg" alt="Hazel Feeney studio gallery space — view 2" width="2016" height="1512" loading="lazy">
+            <span class="studio-photo-caption">Exhibition room &mdash; Charente-Maritime studio</span>
+          </button>
+
+          <button
+            type="button"
+            class="studio-photo-btn"
+            data-studio-photo
+            data-src="./images/20190809_205751.jpg"
+            data-alt="Studio exhibition cabinets featuring bronze sculptures, stoneware vessels and local art"
+            data-caption="Bronzes, vessels, and works by local artists"
+          >
+            <img src="./images/20190809_205751.jpg" alt="Hazel Feeney studio gallery space — view 3" width="2016" height="1512" loading="lazy">
+            <span class="studio-photo-caption">Sculptures &amp; stoneware vessels</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Studio Photo Lightbox -->
+  <div class="lightbox" id="studio-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Studio photograph viewer">
+    <div class="lightbox-dialog lightbox-wide">
+      <button type="button" class="lightbox-close" data-lb-close aria-label="Close viewer">&times;</button>
+
+      <div class="lightbox-stage">
+        <img data-lb-img src="" alt="">
+      </div>
+
+      <div class="lightbox-panel">
+        <div>
+          <span class="lightbox-counter" data-lb-counter style="margin-right:0.75rem;"></span>
+          <span data-lb-caption style="color:var(--text);"></span>
+        </div>
+        <div class="lightbox-nav-row">
+          <button type="button" class="lightbox-btn" data-lb-prev aria-label="Previous photo">&larr; Prev</button>
+          <button type="button" class="lightbox-btn" data-lb-next aria-label="Next photo">Next &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-name">Hazel Feeney</span>
+            <span class="brand-sub">Ceramics &amp; Bronzes</span>
+          </a>
+          <nav class="footer-nav" aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About</a>
+            <a href="faq.html">Questions &amp; Prices</a>
+            <a href="contact.html">Contact</a>
+            <a href="https://www.facebook.com/HazelCeramics/" target="_blank" rel="noopener noreferrer">Facebook</a>
+          </nav>
+        </div>
+
+        <div class="footer-badges">
+          <a class="badge-link badge-light" href="https://www.craftscouncil.org.uk/directory/maker/hazel-feeney-ceramics-and-bronzes/" target="_blank" rel="noopener noreferrer" title="Crafts Council Directory">
+            <img src="./images/cc.jpg" alt="Crafts Council">
+          </a>
+          <a class="badge-link" href="https://www.houzz.fr/professionnels/tableaux-sculptures-et-art/hazel-feeney-pfvwfr-pf~152621183" target="_blank" rel="noopener noreferrer" title="Best of Houzz 2021">
+            <img src="./images/houzz_best_of_2021.png" alt="Best of Houzz Service 2021">
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; Hazel Feeney Ceramics and Bronzes</span>
+        <span>Charente-Maritime, France</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>

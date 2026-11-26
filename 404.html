@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hazel Feeney Ceramics and Bronzes — Page Not Found</title>
+  <meta name="robots" content="noindex">
+  <script>
+    (function () {
+      var path = window.location.pathname || "";
+      var search = window.location.search || "";
+      if (/\/gallery\.php$/i.test(path)) {
+        window.location.replace(path.replace(/gallery\.php$/i, "gallery.html") + search);
+      } else if (/\/(contact\.php|contact_success\.html)$/i.test(path)) {
+        window.location.replace(path.replace(/(contact\.php|contact_success\.html)$/i, "contact.html"));
+      }
+    })();
+  </script>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Inline fallback in case a 404 occurs at a nested path */
+    body { background: #0b0b0d; color: #f0ece6; font-family: "Plus Jakarta Sans", -apple-system, sans-serif; margin: 0; }
+    .not-found-wrap { max-width: 600px; margin: 4.5rem auto; padding: 2.5rem 2rem; text-align: center; background: #17171c; border: 1px solid rgba(255,255,255,0.09); border-radius: 14px; }
+    .not-found-code { font-family: "Cormorant Garamond", Georgia, serif; font-size: 4rem; line-height: 1; color: #c6a272; margin-bottom: 0.5rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-name">Hazel Feeney</span>
+        <span class="brand-sub">Ceramics &amp; Bronzes</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="gallery.html">Gallery</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="faq.html">Questions</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="nav-social" href="https://www.facebook.com/HazelCeramics/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="not-found-wrap">
+        <div class="not-found-code">404</div>
+        <h1>Page Not Found</h1>
+        <p>
+          Sorry, the page you're looking for has moved or no longer exists.
+          You can explore the sculpture gallery or return to the home page below.
+        </p>
+        <div class="btn-group" style="justify-content:center;">
+          <a class="btn btn-primary" href="index.html">Return Home</a>
+          <a class="btn btn-outline" href="gallery.html">View Gallery</a>
+          <a class="btn btn-outline" href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top:0;padding-top:0;border-top:none;">
+        <span>&copy; Hazel Feeney Ceramics and Bronzes</span>
+        <span><a href="index.html">Home</a> &middot; <a href="gallery.html">Gallery</a> &middot; <a href="contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>

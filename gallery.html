@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hazel Feeney Ceramics and Bronzes — Gallery</title>
+  <meta name="description" content="Explore limited edition bronzes and hand-built stoneware ceramics by sculptor Hazel Feeney.">
+  <meta name="keywords" content="sculpture, bronze, ceramic, figure, hazel, feeney, artist, art, gallery">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-name">Hazel Feeney</span>
+        <span class="brand-sub">Ceramics &amp; Bronzes</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="site-nav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="gallery.html" aria-current="page">Gallery</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="faq.html">Questions</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="nav-social" href="https://www.facebook.com/HazelCeramics/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Catalogue</span>
+        <h1>Sculpture Gallery</h1>
+        <p class="lead">
+          Select any piece to inspect it up close. Use the filter below to browse limited-edition bronzes
+          or hand-built stoneware ceramics, and swipe or use arrow keys in the viewer.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-pills" role="group" aria-label="Filter sculptures by material">
+            <button type="button" class="filter-pill active" data-filter="all" aria-pressed="true">All Works</button>
+            <button type="button" class="filter-pill" data-filter="Bronze" aria-pressed="false">Bronzes</button>
+            <button type="button" class="filter-pill" data-filter="Ceramic" aria-pressed="false">Ceramics</button>
+          </div>
+          <span class="filter-count" id="filter-count"></span>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid" aria-live="polite"></div>
+
+        <noscript>
+          <div class="card" style="margin-top:1.5rem;">
+            <p>Please enable JavaScript to browse the interactive sculpture gallery and lightbox viewer.</p>
+          </div>
+        </noscript>
+      </div>
+    </section>
+  </main>
+
+  <!-- Museum Lightbox Viewer -->
+  <div class="lightbox" id="gallery-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Sculpture viewer">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" data-lb-close aria-label="Close viewer">&times;</button>
+
+      <div class="lightbox-stage">
+        <img data-lb-img src="" alt="">
+      </div>
+
+      <div class="lightbox-panel">
+        <div>
+          <div class="lightbox-counter" data-lb-counter></div>
+          <span class="lightbox-category" data-lb-category></span>
+          <h2 class="lightbox-title" data-lb-title></h2>
+          <p class="lightbox-desc" data-lb-desc></p>
+          <p class="lightbox-medium" data-lb-medium></p>
+        </div>
+
+        <div class="lightbox-actions">
+          <a class="btn btn-primary btn-sm" data-lb-enquire href="contact.html">Enquire about this piece</a>
+          <div class="lightbox-nav-row">
+            <button type="button" class="lightbox-btn" data-lb-prev aria-label="Previous sculpture">&larr; Previous</button>
+            <button type="button" class="lightbox-btn" data-lb-next aria-label="Next sculpture">Next &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-name">Hazel Feeney</span>
+            <span class="brand-sub">Ceramics &amp; Bronzes</span>
+          </a>
+          <nav class="footer-nav" aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About</a>
+            <a href="faq.html">Questions &amp; Prices</a>
+            <a href="contact.html">Contact</a>
+            <a href="https://www.facebook.com/HazelCeramics/" target="_blank" rel="noopener noreferrer">Facebook</a>
+          </nav>
+        </div>
+
+        <div class="footer-badges">
+          <a class="badge-link badge-light" href="https://www.craftscouncil.org.uk/directory/maker/hazel-feeney-ceramics-and-bronzes/" target="_blank" rel="noopener noreferrer" title="Crafts Council Directory">
+            <img src="./images/cc.jpg" alt="Crafts Council">
+          </a>
+          <a class="badge-link" href="https://www.houzz.fr/professionnels/tableaux-sculptures-et-art/hazel-feeney-pfvwfr-pf~152621183" target="_blank" rel="noopener noreferrer" title="Best of Houzz 2021">
+            <img src="./images/houzz_best_of_2021.png" alt="Best of Houzz Service 2021">
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; Hazel Feeney Ceramics and Bronzes</span>
+        <span>Interested in a sculpture? <a href="faq.html">View prices &amp; finishes</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="gallery-data.js"></script>
+  <script src="gallery.js"></script>
+  <script src="site.js"></script>
+</body>
+</html>

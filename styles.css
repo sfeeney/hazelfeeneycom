@@ -211,13 +211,19 @@ p:last-child {
   background: var(--accent);
 }
 
+.nav-socials {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-left: 0.35rem;
+}
+
 .nav-social {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   width: 36px;
   height: 36px;
-  margin-left: 0.35rem;
   border-radius: 50%;
   border: 1px solid var(--border);
   color: var(--text-muted);
@@ -1435,7 +1441,7 @@ main {
     background: var(--accent-soft);
   }
 
-  .nav-social {
+  .nav-socials {
     margin: 0.5rem 0 0 0.75rem;
   }
 

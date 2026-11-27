@@ -35,12 +35,12 @@
   }
 
   /* ------------------------------------------------------------------------
-     Spam-Resistant Email Assembly (enquiries@hazelfeeney.com)
+     Spam-Resistant Email Assembly (hazel.f784@gmail.com)
      Assembled client-side on interaction so scrapers don't harvest mailto:.
      ------------------------------------------------------------------------ */
   function getEmailAddress() {
-    const user = "enquiries";
-    const domain = ["hazelfeeney", "com"].join(".");
+    const user = "hazel.f784";
+    const domain = ["gmail", "com"].join(".");
     return user + "@" + domain;
   }
 

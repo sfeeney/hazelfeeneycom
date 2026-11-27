@@ -384,15 +384,5 @@ window.GALLERY_ITEMS = [
     description: "Two adults embracing (small)",
     medium: "Ceramic",
     alt: "Loving Couple - two adults embracing (small)"
-  },
-  {
-    id: 39,
-    fileName: "HF_April2009_054",
-    fileType: "jpg",
-    category: "Ceramic",
-    title: "Horse and Rider",
-    description: "Hand-built stoneware sculpture",
-    medium: "Ceramic",
-    alt: "Horse and Rider"
   }
 ];
